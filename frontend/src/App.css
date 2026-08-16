@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f9; margin: 0; padding: 20px; }
+.container { max-width: 700px; margin: auto; }
+.post-form, .post-card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+input, textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+button { background: #007bff; color: white; border: none; padding: 8px 12px; border-radius: 4px; cursor: pointer; margin-right: 5px; }
+button:hover { background: #0056b3; }
+.delete-btn { background: #dc3545; }
+.delete-btn:hover { background: #a71d2a; }
+.post-actions { margin-top: 10px; }
+.comments-section { margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px; }
+.comment-item { display: flex; justify-content: space-between; align-items: center; background: #f9f9f9; padding: 5px 10px; margin: 5px 0; border-radius: 4px; }
+.comment-item button { background: none; color: #dc3545; font-weight: bold; font-size: 16px; padding: 0 5px; }
